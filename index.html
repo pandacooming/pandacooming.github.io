@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Max Yang (pandacooming) — AI Infrastructure & Distributed LLM Inference</title>
+  <meta name="description" content="Max Yang (pandacooming) — AI Infrastructure Engineer working on Kubernetes-native orchestration, distributed LLM inference, vllm-project/aibrix, and juicedata/juicefs." />
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --surface: #121826;
+      --surface-hover: #182032;
+      --border: #222d44;
+      --text: #e6edf7;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-2: #818cf8;
+      --pill-bg: rgba(56, 189, 248, 0.12);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Helvetica Neue", Arial, sans-serif;
+      background: radial-gradient(circle at top right, rgba(56, 189, 248, 0.08), transparent 40%),
+                  radial-gradient(circle at bottom left, rgba(129, 140, 248, 0.08), transparent 40%),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 64px 24px 80px;
+    }
+    header {
+      margin-bottom: 48px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--pill-bg);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: clamp(2rem, 4vw, 2.75rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+    }
+    .handle {
+      color: var(--muted);
+      font-weight: 400;
+    }
+    .subtitle {
+      font-size: 1.125rem;
+      color: var(--muted);
+      max-width: 680px;
+      margin-bottom: 24px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #08101c;
+    }
+    .btn-primary:hover { transform: translateY(-1px); opacity: 0.95; }
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn-secondary:hover {
+      background: var(--surface-hover);
+      border-color: var(--accent);
+    }
+    section { margin-bottom: 44px; }
+    h2 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px;
+      transition: border-color 0.18s ease, transform 0.18s ease;
+    }
+    .card:hover {
+      border-color: rgba(56, 189, 248, 0.45);
+      transform: translateY(-2px);
+    }
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+    .card-title {
+      font-size: 1.08rem;
+      font-weight: 600;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .card-title:hover { color: var(--accent); }
+    .card-meta {
+      font-size: 0.78rem;
+      color: var(--accent);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .card p {
+      font-size: 0.94rem;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .tag {
+      font-size: 0.76rem;
+      color: var(--text);
+      background: rgba(148, 163, 184, 0.12);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      padding: 3px 9px;
+      border-radius: 6px;
+    }
+    .focus-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+    }
+    .focus-list li {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      font-size: 0.93rem;
+      color: var(--muted);
+    }
+    .focus-list strong {
+      display: block;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+    footer {
+      margin-top: 56px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-size: 0.86rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <span class="badge">AI Infrastructure &amp; Cloud Native</span>
+      <h1>Max Yang <span class="handle">(@pandacooming)</span></h1>
+      <p class="subtitle">
+        Building Kubernetes-native distributed LLM inference systems, intelligent request routing, and high-throughput storage integration for large-scale AI serving.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/pandacooming" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+        <a class="btn btn-secondary" href="https://github.com/vllm-project/aibrix" target="_blank" rel="noopener noreferrer">vllm-project/aibrix</a>
+        <a class="btn btn-secondary" href="https://github.com/juicedata/juicefs" target="_blank" rel="noopener noreferrer">juicedata/juicefs</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Open-Source Contributions</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="card-header">
+            <a class="card-title" href="https://github.com/vllm-project/aibrix" target="_blank" rel="noopener noreferrer">vllm-project/aibrix</a>
+            <span class="card-meta">36+ Commits</span>
+          </div>
+          <p>
+            Core infrastructure contributions to AIBrix, a pluggable Kubernetes control plane and gateway for cost-efficient GenAI inference.
+          </p>
+          <div class="tags">
+            <span class="tag">Gateway Routing</span>
+            <span class="tag">PD Disaggregation</span>
+            <span class="tag">RFC #3751 Telemetry</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-header">
+            <a class="card-title" href="https://github.com/juicedata/juicefs" target="_blank" rel="noopener noreferrer">juicedata/juicefs</a>
+            <span class="card-meta">Storage &amp; Serving</span>
+          </div>
+          <p>
+            Exploring and integrating distributed POSIX storage with Kubernetes model-serving pipelines to accelerate elastic scale-out and cold-start model loading.
+          </p>
+          <div class="tags">
+            <span class="tag">JuiceFS</span>
+            <span class="tag">Model Warmup</span>
+            <span class="tag">Kubernetes</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Focus</h2>
+      <ul class="focus-list">
+        <li>
+          <strong>Distributed LLM Inference</strong>
+          Prefill-Decode (PD) disaggregation, KV-cache-aware scheduling, and latency-aware routing.
+        </li>
+        <li>
+          <strong>Kubernetes Control Planes</strong>
+          Custom controllers, Gateway API extensions, and autoscaling for GPU workloads.
+        </li>
+        <li>
+          <strong>Observability &amp; Storage</strong>
+          Inference telemetry (RFC #3751) and high-throughput distributed file systems for model weights.
+        </li>
+      </ul>
+    </section>
+
+    <footer>
+      <span>Max Yang &middot; pandacooming</span>
+      <span><a href="https://github.com/pandacooming" target="_blank" rel="noopener noreferrer">github.com/pandacooming</a></span>
+    </footer>
+  </main>
+</body>
+</html>
