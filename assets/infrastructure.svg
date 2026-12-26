@@ -1,22 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 560 410" width="560" height="410" fill="none" stroke-linejoin="round" stroke-linecap="round">
   <style>
     :root {
-      --wire:#5278bd; --grid:#738eb9; --ink:#244986; --edge:#4d6d9c;
-      --white:#fdfefe; --face:#e8effc; --side:#b8ccee; --shade:#88a6db;
-      --core:#204eb0; --mid:#3974df; --light:#8ebcff; --signal:#aee6ff;
-      --contact:#18336e; --path:#6587c3; --thin:#a8bfdf; --glint:#fbfdff;
+      --wire:#d69861; --grid:#ca8351; --ink:#f6cf93; --edge:#cb8750;
+      --white:#793224; --face:#3b1011; --side:#6a231d; --shade:#330b0d;
+      --core:#711c15; --mid:#ac5831; --light:#e8ae63; --signal:#ffe6aa;
+      --contact:#1b0508; --path:#df9e62; --thin:#ae6844; --glint:#ffdda6;
     }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --wire:#759ee2; --grid:#778fb7; --ink:#91b6fa; --edge:#678dd0;
-        --white:#283e61; --face:#192d4c; --side:#243b63; --shade:#162b4d;
-        --core:#244fac; --mid:#3466d1; --light:#73abff; --signal:#bbeaff;
-        --contact:#0b1a36; --path:#698ec8; --thin:#365b91; --glint:#b7d6ff;
-      }
-    }
-    .line { stroke:var(--ink); stroke-width:1.35 }
+    .line { stroke:var(--ink); stroke-width:1.22 }
     .trace { stroke:var(--path); stroke-width:1 }
-    .connect { stroke:var(--wire); stroke-width:1.2 }
+    .connect { stroke:var(--wire); stroke-width:1.04 }
     .node { stroke:var(--ink); fill:var(--white); stroke-width:1.3 }
   </style>
   <defs>
@@ -28,21 +20,31 @@
     <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse">
       <path d="M-1 1 1-1M0 5 5 0M4 6 6 4" stroke="var(--ink)" stroke-width=".7"/>
     </pattern>
-    <linearGradient id="ivory" x2="0.2" y2="1">
-      <stop stop-color="var(--white)"/><stop offset="1" stop-color="var(--face)"/>
+    <linearGradient id="ivory" x1=".18" y1="1" x2=".74" y2="0">
+      <stop stop-color="#401011"/><stop offset=".33" stop-color="#6b201c"/>
+      <stop offset=".64" stop-color="#4c1415"/><stop offset="1" stop-color="#2b0b0f"/>
     </linearGradient>
-    <linearGradient id="board" x2="0.25" y2="1">
-      <stop stop-color="var(--light)"/><stop offset="1" stop-color="var(--mid)"/>
+    <linearGradient id="brushed" x1=".96" y1="1" x2=".18" y2="0">
+      <stop stop-color="#762416"/><stop offset=".42" stop-color="#481314"/>
+      <stop offset=".8" stop-color="#803521"/><stop offset="1" stop-color="#541910"/>
     </linearGradient>
-    <linearGradient id="chip" x2="0.8" y2="0.6">
-      <stop stop-color="var(--mid)"/><stop offset=".65" stop-color="var(--core)"/><stop offset="1" stop-color="var(--contact)"/>
+    <linearGradient id="board" x1="0" x2=".8" y1=".7" y2=".16">
+      <stop stop-color="#7b381d"/><stop offset=".31" stop-color="#d59a5e"/>
+      <stop offset=".53" stop-color="#a9673c"/><stop offset=".96" stop-color="#40100c"/>
+    </linearGradient>
+    <linearGradient id="gold" x1=".12" y1=".05" x2=".9" y2=".7">
+      <stop stop-color="#ffc77f"/><stop offset=".42" stop-color="#fff1bd"/>
+      <stop offset=".67" stop-color="#e6a14c"/><stop offset="1" stop-color="#c67729"/>
+    </linearGradient>
+    <linearGradient id="chip" x2=".8" y2=".6">
+      <stop stop-color="#aa5528"/><stop offset=".65" stop-color="#6a190f"/><stop offset="1" stop-color="#2b0908"/>
     </linearGradient>
     <path id="face" d="M-149-4-8-74Q0-78 8-74L149-4Q157 0 149 4L8 74Q0 78-8 74L-149 4Q-157 0-149-4Z"/>
     <path id="left" d="M-153 0v23q0 2 4 4L-8 97Q-4 99 0 99V76Z"/>
     <path id="right" d="M153 0v23q0 2-4 4L8 97Q4 99 0 99V76Z"/>
     <path id="seams" d="M-149 21-8 91Q0 95 8 91L149 21" stroke-width=".7"/>
     <g id="stack" class="line">
-      <use xlink:href="#left" fill="var(--side)"/>
+      <use xlink:href="#left" fill="url(#brushed)"/>
       <use xlink:href="#right" fill="var(--shade)"/>
       <use xlink:href="#right" fill="url(#hatch)" opacity=".45"/>
       <use xlink:href="#seams" stroke="var(--edge)"/>
@@ -97,8 +99,8 @@
         <rect x="-27.5" y="-27.5" width="55" height="55" fill="url(#chip)"/>
         <rect x="-23" y="-23" width="46" height="46" fill="none" stroke="var(--light)" stroke-width=".7"/>
         <path d="M-18-18h36v36h-36zM0-18v36M-18 0h36" stroke="var(--contact)" stroke-width=".85"/>
-        <path d="M-16-16h14v14h-14zm18 0h14v14H2zm0 18h14v14H2zm-18 0h14v14h-14z" fill="var(--light)" stroke="none" opacity=".83"/>
-        <path d="M-16 2h14v14h-14z" fill="var(--signal)" stroke="none" opacity=".8"/>
+        <path d="M-16-16h14v14h-14zm18 0h14v14H2zm0 18h14v14H2zm-18 0h14v14h-14z" fill="url(#gold)" stroke="none"/>
+        <path d="M-16 2h14v14h-14z" fill="var(--signal)" stroke="none" opacity=".74"/>
       </g>
     </g>
     <g id="small-cube" class="line">
@@ -106,11 +108,11 @@
       <path d="M0 0 13-6.5V7L0 14Z" fill="var(--shade)"/>
       <path d="m0 0-13-6.5V7L0 14Z" fill="var(--side)"/>
     </g>
-    <path id="cross" d="M-4 0h8M0-4v8" stroke="var(--edge)" stroke-width="1.2"/>
+    <path id="cross" d="M0-6 1.1-1.1 5.5 0 1.1 1.1 0 6-1.1 1.1-5.5 0-1.1-1.1Z" fill="var(--signal)"/>
   </defs>
   <!-- The network behind the three boards. -->
-  <rect width="560" height="410" fill="url(#dots)" mask="url(#edges)" opacity=".56"/>
-  <g class="connect" opacity=".69">
+  <rect width="560" height="410" fill="url(#dots)" mask="url(#edges)" opacity=".36"/>
+  <g class="connect" opacity=".76">
     <path d="M149 131 55 84V55m138 66-51-25V62l-23-12m258 55 82-41 24 12 29-14M409 129l70-35"/>
     <path d="M115 196 62 169l-36 18m101 12-39-19v-41l-25-13m81 116L54 287v47m85-140-39 19v22l-46 23-25-12"/>
     <path d="M420 197l44-22v-28l53-27m-99 92 45-22 30 15 41-21m-114 54 37 19 49-25m-63 44 51 26v41"/>
@@ -128,7 +130,7 @@
     <circle cx="494" cy="343" r="3.6"/><circle cx="430" cy="372" r="3"/>
     <circle cx="76" cy="357" r="3"/><circle cx="102" cy="322" r="3"/>
   </g>
-  <g fill="var(--core)" stroke="var(--ink)">
+  <g fill="#eea959" stroke="var(--ink)">
     <circle cx="88" cy="139" r="3.6"/><circle cx="54" cy="287" r="3.6"/>
     <circle cx="459" cy="64" r="3.6"/><circle cx="464" cy="175" r="3.6"/>
     <circle cx="506" cy="232" r="3.8"/><circle cx="462" cy="327" r="3"/>

@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#240305">
   <title>Max Yang · Cloud infrastructure &amp; LLM inference</title>
   <meta name="description" content="I build and run Linux systems and private clouds. My open source work focuses on LLM inference on Kubernetes. Explore my contributions to AIBrix and LeaderWorkerSet, and my Go tool mcpvfs.">
   <link rel="canonical" href="https://pandacooming.github.io/">
@@ -11,15 +12,15 @@
   <meta property="og:title" content="Max Yang · Cloud infrastructure &amp; LLM inference">
   <meta property="og:description" content="Linux, private clouds, and LLM inference on Kubernetes. My work on AIBrix, LeaderWorkerSet, and mcpvfs.">
   <meta property="og:url" content="https://pandacooming.github.io/">
-  <meta property="og:image" content="https://pandacooming.github.io/assets/share.png?v=cobalt">
+  <meta property="og:image" content="https://pandacooming.github.io/assets/share.png?v=velvet">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Max Yang, cloud infrastructure engineer, alongside an illustration of a layered compute board.">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/svg+xml" href="assets/mark.svg?v=cobalt">
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg?v=velvet">
   <link rel="preload" as="font" type="font/woff2" href="assets/dm-sans.woff2" crossorigin>
   <link rel="preload" as="font" type="font/woff2" href="assets/newsreader.woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=cobalt">
+  <link rel="stylesheet" href="style.css?v=velvet">
   <script src="theme.js"></script>
 </head>
 <body>
@@ -33,21 +34,21 @@
     <symbol id="folder" viewBox="0 0 32 32"><path d="M3 10V7a2 2 0 0 1 2-2h7l3.5 4H27a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><path d="m9 14 4 4-4 4m8 0h6"/></symbol>
   </svg>
 
-  <header class="wrap">
-    <a class="identity" href="#top"><img src="assets/max.jpg" alt="" width="38" height="38">Max Yang</a>
-    <nav aria-label="Main">
-      <a href="#about">About</a>
-      <a href="#open-source">Open source</a>
-      <a href="#projects">Projects</a>
-    </nav>
-    <button id="theme" type="button" aria-label="Toggle dark mode" hidden>
-      <svg aria-hidden="true" class="icon moon" viewBox="0 0 24 24"><path d="M21.2 13.4A9.5 9.5 0 0 1 10.6 2.8a9.45 9.45 0 1 0 10.6 10.6Z"/></svg>
-      <svg aria-hidden="true" class="icon sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.45 1.45m11.1 11.1L19 19M5 19l1.45-1.45m11.1-11.1L19 5"/></svg>
-    </button>
-  </header>
+  <header class="masthead">
+    <div class="topbar wrap">
+      <a class="identity" href="#top"><img src="assets/max.jpg" alt="" width="38" height="38">Max Yang</a>
+      <nav aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#open-source">Open source</a>
+        <a href="#projects">Projects</a>
+      </nav>
+      <button id="theme" type="button" aria-label="Toggle dark mode" hidden>
+        <svg aria-hidden="true" class="icon moon" viewBox="0 0 24 24"><path d="M21.2 13.4A9.5 9.5 0 0 1 10.6 2.8a9.45 9.45 0 1 0 10.6 10.6Z"/></svg>
+        <svg aria-hidden="true" class="icon sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.45 1.45m11.1 11.1L19 19M5 19l1.45-1.45m11.1-11.1L19 5"/></svg>
+      </button>
+    </div>
 
-  <main class="wrap">
-    <section class="hero" id="about" aria-labelledby="hello">
+    <section class="hero wrap" id="about" aria-labelledby="hello">
       <div class="intro">
         <p class="eyebrow">Cloud Infrastructure Engineer</p>
         <h1 id="hello">Hey, I’m <em>Max.</em></h1>
@@ -57,9 +58,11 @@
           <svg class="icon" aria-hidden="true"><use href="#out"/></svg>
         </a>
       </div>
-      <img class="drawing" src="assets/infrastructure.svg?v=cobalt" alt="" width="560" height="410" fetchpriority="high">
+      <img class="drawing" src="assets/infrastructure.svg?v=velvet" alt="" width="560" height="410" fetchpriority="high">
     </section>
+  </header>
 
+  <main class="wrap">
     <section id="open-source" aria-labelledby="open-heading">
       <h2 id="open-heading" class="section-title">Open source</h2>
       <div class="contributions">
