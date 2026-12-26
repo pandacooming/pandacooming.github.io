@@ -19,35 +19,35 @@
 }
 :root {
   color-scheme: light;
-  --paper: #fafaf6;
-  --surface: #fffffc;
-  --ink: #172922;
-  --body: #41514a;
-  --muted: #57675f;
-  --line: #d8dfd7;
-  --accent: #13654d;
-  --accent2: #09513c;
-  --button: #154e3e;
-  --on-button: #f7fff9;
-  --tint: #ecf3ec;
-  --code: #e8eee8;
+  --paper: #f8fafd;
+  --surface: #ffffff;
+  --ink: #101c32;
+  --body: #3e4c63;
+  --muted: #57667e;
+  --line: #d8e0ed;
+  --accent: #2354c6;
+  --accent2: #183e9e;
+  --button: #214fc3;
+  --on-button: #ffffff;
+  --tint: #edf3ff;
+  --code: #e5ecfa;
   --heading: Newsreader, Georgia, serif;
   --mono: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --paper: #101916;
-  --surface: #16211d;
-  --ink: #f0f3e9;
-  --body: #c7d2c9;
-  --muted: #a3b8ae;
-  --line: #31423b;
-  --accent: #98d8b8;
-  --accent2: #c0f2d2;
-  --button: #a5d9b9;
-  --on-button: #0c3126;
-  --tint: #1c3129;
-  --code: #283c32;
+  --paper: #101319;
+  --surface: #171c25;
+  --ink: #eef3fc;
+  --body: #c6d0e2;
+  --muted: #9fadc4;
+  --line: #303b50;
+  --accent: #96baff;
+  --accent2: #b7d3ff;
+  --button: #94baff;
+  --on-button: #081b3d;
+  --tint: #1b2a44;
+  --code: #283856;
 }
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-padding-top: 22px; }

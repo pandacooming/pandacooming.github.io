@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 560 410" width="560" height="410" fill="none" stroke-linejoin="round" stroke-linecap="round">
   <style>
     :root {
-      --wire:#49876d; --grid:#709382; --ink:#205842; --edge:#467862;
-      --white:#fbfcf6; --face:#e6efe3; --side:#b0ccb7; --shade:#7fad94;
-      --jade:#177254; --green:#409c70; --light:#88cf91; --signal:#b7f386;
-      --contact:#104231; --path:#609a79; --thin:#a3bda4; --glint:#f7fff5;
+      --wire:#5278bd; --grid:#738eb9; --ink:#244986; --edge:#4d6d9c;
+      --white:#fdfefe; --face:#e8effc; --side:#b8ccee; --shade:#88a6db;
+      --core:#204eb0; --mid:#3974df; --light:#8ebcff; --signal:#aee6ff;
+      --contact:#18336e; --path:#6587c3; --thin:#a8bfdf; --glint:#fbfdff;
     }
     @media (prefers-color-scheme: dark) {
       :root {
-        --wire:#71b699; --grid:#739f89; --ink:#90c4a7; --edge:#669e80;
-        --white:#284739; --face:#1d3a2d; --side:#254639; --shade:#173626;
-        --jade:#155942; --green:#25805a; --light:#5caf78; --signal:#ceffa2;
-        --contact:#102820; --path:#6da180; --thin:#416d57; --glint:#a6dfaf;
+        --wire:#759ee2; --grid:#778fb7; --ink:#91b6fa; --edge:#678dd0;
+        --white:#283e61; --face:#192d4c; --side:#243b63; --shade:#162b4d;
+        --core:#244fac; --mid:#3466d1; --light:#73abff; --signal:#bbeaff;
+        --contact:#0b1a36; --path:#698ec8; --thin:#365b91; --glint:#b7d6ff;
       }
     }
     .line { stroke:var(--ink); stroke-width:1.35 }
@@ -31,11 +31,11 @@
     <linearGradient id="ivory" x2="0.2" y2="1">
       <stop stop-color="var(--white)"/><stop offset="1" stop-color="var(--face)"/>
     </linearGradient>
-    <linearGradient id="jade" x2="0.25" y2="1">
-      <stop stop-color="var(--light)"/><stop offset="1" stop-color="var(--green)"/>
+    <linearGradient id="board" x2="0.25" y2="1">
+      <stop stop-color="var(--light)"/><stop offset="1" stop-color="var(--mid)"/>
     </linearGradient>
     <linearGradient id="chip" x2="0.8" y2="0.6">
-      <stop stop-color="var(--green)"/><stop offset=".65" stop-color="var(--jade)"/><stop offset="1" stop-color="var(--contact)"/>
+      <stop stop-color="var(--mid)"/><stop offset=".65" stop-color="var(--core)"/><stop offset="1" stop-color="var(--contact)"/>
     </linearGradient>
     <path id="face" d="M-149-4-8-74Q0-78 8-74L149-4Q157 0 149 4L8 74Q0 78-8 74L-149 4Q-157 0-149-4Z"/>
     <path id="left" d="M-153 0v23q0 2 4 4L-8 97Q-4 99 0 99V76Z"/>
@@ -52,7 +52,7 @@
     <g id="lights" stroke="var(--contact)" stroke-width="1">
       <circle r="2.65" fill="var(--signal)"/>
       <circle cx="10" r="2.65" fill="var(--signal)"/>
-      <circle cx="20" r="2.65" fill="var(--green)"/>
+      <circle cx="20" r="2.65" fill="var(--mid)"/>
     </g>
     <g id="rack" fill="var(--contact)">
       <rect width="19" height="7.3" rx="1.1"/>
@@ -86,7 +86,7 @@
         <rect x="-30" y="-30" width="60" height="60" rx="2" fill="var(--contact)" class="line"/>
       </g>
       <g stroke="var(--ink)" stroke-width="1.15">
-        <path d="M-55 0 0 27.5 55 0v-13H-55Z" fill="var(--jade)"/>
+        <path d="M-55 0 0 27.5 55 0v-13H-55Z" fill="var(--core)"/>
         <path d="M0 27.5 55 0v-13L0 14.5Z" fill="var(--contact)"/>
       </g>
       <g stroke="var(--signal)" stroke-width="1.5">
@@ -128,7 +128,7 @@
     <circle cx="494" cy="343" r="3.6"/><circle cx="430" cy="372" r="3"/>
     <circle cx="76" cy="357" r="3"/><circle cx="102" cy="322" r="3"/>
   </g>
-  <g fill="var(--jade)" stroke="var(--ink)">
+  <g fill="var(--core)" stroke="var(--ink)">
     <circle cx="88" cy="139" r="3.6"/><circle cx="54" cy="287" r="3.6"/>
     <circle cx="459" cy="64" r="3.6"/><circle cx="464" cy="175" r="3.6"/>
     <circle cx="506" cy="232" r="3.8"/><circle cx="462" cy="327" r="3"/>
@@ -167,13 +167,13 @@
   <!-- Interconnect -->
   <g transform="translate(280 199)">
     <g class="line">
-      <use xlink:href="#left" fill="var(--jade)"/>
+      <use xlink:href="#left" fill="var(--core)"/>
       <use xlink:href="#right" fill="var(--contact)"/>
       <use xlink:href="#seams" stroke="var(--light)"/>
-      <use xlink:href="#face" fill="url(#jade)"/>
+      <use xlink:href="#face" fill="url(#board)"/>
       <use xlink:href="#face" transform="scale(.925)" stroke="var(--glint)" stroke-width=".8"/>
     </g>
-    <g transform="matrix(1 .5 -1 .5 0 0)" stroke="var(--jade)" stroke-width=".95">
+    <g transform="matrix(1 .5 -1 .5 0 0)" stroke="var(--core)" stroke-width=".95">
       <rect x="-61" y="-61" width="122" height="122" rx="4"/><rect x="-56" y="-56" width="112" height="112" rx="4"/>
       <rect x="-51" y="-51" width="102" height="102" rx="4"/><rect x="-46" y="-46" width="92" height="92" rx="4"/>
       <rect x="-41" y="-41" width="82" height="82" rx="4"/>
