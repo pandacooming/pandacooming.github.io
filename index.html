@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <meta name="theme-color" content="#240305">
+  <meta name="theme-color" content="#42070e">
   <title>Max Yang · Cloud infrastructure &amp; LLM inference</title>
   <meta name="description" content="I build and run Linux systems and private clouds. My open source work focuses on LLM inference on Kubernetes. Explore my contributions to AIBrix and LeaderWorkerSet, and my Go tool mcpvfs.">
   <link rel="canonical" href="https://pandacooming.github.io/">
@@ -12,15 +12,16 @@
   <meta property="og:title" content="Max Yang · Cloud infrastructure &amp; LLM inference">
   <meta property="og:description" content="Linux, private clouds, and LLM inference on Kubernetes. My work on AIBrix, LeaderWorkerSet, and mcpvfs.">
   <meta property="og:url" content="https://pandacooming.github.io/">
-  <meta property="og:image" content="https://pandacooming.github.io/assets/share.png?v=velvet">
+  <meta property="og:image" content="https://pandacooming.github.io/assets/share.png?v=folio">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Max Yang, cloud infrastructure engineer, alongside an illustration of a layered compute board.">
+  <meta property="og:image:alt" content="Max Yang, cloud infrastructure engineer. His GitHub avatar shows a white rabbit in sunglasses relaxing in a red armchair.">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/svg+xml" href="assets/mark.svg?v=velvet">
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg?v=folio">
   <link rel="preload" as="font" type="font/woff2" href="assets/dm-sans.woff2" crossorigin>
   <link rel="preload" as="font" type="font/woff2" href="assets/newsreader.woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=velvet">
+  <link rel="preload" as="font" type="font/woff2" href="assets/newsreader-italic.woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=folio">
   <script src="theme.js"></script>
 </head>
 <body>
@@ -28,15 +29,14 @@
   <svg width="0" height="0" class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
     <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
     <symbol id="up" viewBox="0 0 24 24"><path d="M12 21V3M4 11l8-8 8 8"/></symbol>
-    <symbol id="clock" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 1-9 9M3.8 8.3l.3-.6M6.6 4.8l.5-.3M12 7v5l3.3 2"/></symbol>
-    <symbol id="layers" viewBox="0 0 32 32"><path d="m16 3 13 7-13 7-13-7z" fill="currentColor" fill-opacity=".14"/><path d="m3 16 13 7 13-7M3 22l13 7 13-7"/></symbol>
-    <symbol id="workers" viewBox="0 0 32 32"><rect x="11.5" y="3" width="9" height="8" rx="1.4" fill="currentColor" fill-opacity=".15"/><path d="M16 11v5M6.5 21v-5h19v5M16 16v5"/><rect x="3" y="21" width="7" height="7" rx="1.2"/><rect x="12.5" y="21" width="7" height="7" rx="1.2"/><rect x="22" y="21" width="7" height="7" rx="1.2"/></symbol>
-    <symbol id="folder" viewBox="0 0 32 32"><path d="M3 10V7a2 2 0 0 1 2-2h7l3.5 4H27a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><path d="m9 14 4 4-4 4m8 0h6"/></symbol>
   </svg>
 
   <header class="masthead">
     <div class="topbar wrap">
-      <a class="identity" href="#top"><img src="assets/max.jpg" alt="" width="38" height="38">Max Yang</a>
+      <a class="github" href="https://github.com/pandacooming" aria-label="Visit @pandacooming on GitHub">
+        <span class="github-mark" aria-hidden="true"></span>@pandacooming
+        <svg class="icon" aria-hidden="true"><use href="#out"/></svg>
+      </a>
       <nav aria-label="Main">
         <a href="#about">About</a>
         <a href="#open-source">Open source</a>
@@ -49,16 +49,15 @@
     </div>
 
     <section class="hero wrap" id="about" aria-labelledby="hello">
+      <h1 id="hello" aria-label="Max Yang">
+        <span class="given">Max</span>
+        <span class="cameo"><img src="assets/max.jpg?v=folio" alt="" width="460" height="460" fetchpriority="high"></span>
+        <span class="family">Yang</span>
+      </h1>
       <div class="intro">
-        <p class="eyebrow">Cloud Infrastructure Engineer</p>
-        <h1 id="hello">Hey, I’m <em>Max.</em></h1>
-        <p class="bio">I build and run Linux systems and private clouds. My open source work focuses on <strong>LLM inference on Kubernetes</strong>.</p>
-        <a class="github" href="https://github.com/pandacooming" aria-label="Visit @pandacooming on GitHub">
-          <span class="github-mark" aria-hidden="true"></span>@pandacooming
-          <svg class="icon" aria-hidden="true"><use href="#out"/></svg>
-        </a>
+        <p class="role">Cloud Infrastructure Engineer</p>
+        <p class="bio"><span>I build and run Linux systems and private clouds.</span> My open source work focuses on <strong>LLM inference on Kubernetes</strong>.</p>
       </div>
-      <img class="drawing" src="assets/infrastructure.svg?v=velvet" alt="" width="560" height="410" fetchpriority="high">
     </section>
   </header>
 
@@ -68,15 +67,14 @@
       <div class="contributions">
         <article id="aibrix">
           <h3><a class="project-name" href="https://github.com/vllm-project/aibrix">
-            <svg class="icon project-icon" aria-hidden="true"><use href="#layers"/></svg>
             AIBrix<svg class="icon arrow" aria-hidden="true"><use href="#out"/></svg>
           </a></h3>
           <ul class="highlights">
-            <li><strong>Gateway routing</strong> · In a 1,000-pod test, my 64-pod shortlist cut Redis commands per decision from <b>1,001 to 65</b>.</li>
-            <li><strong>Observability</strong> · I built gateway telemetry and a Grafana dashboard for token latency and replica load.</li>
+            <li><strong>Gateway routing</strong> In a 1,000&#8209;pod test, my 64&#8209;pod shortlist cut Redis commands per decision from <b>1,001 to 65</b>.</li>
+            <li><strong>Observability</strong> I built gateway telemetry and a Grafana dashboard for token latency and replica load.</li>
           </ul>
           <div class="progress">
-            <h4><svg class="icon" aria-hidden="true"><use href="#clock"/></svg>In progress</h4>
+            <h4>In progress</h4>
             <p>On one NVIDIA L4, vLLM engine initialization fell from <b>139.9&nbsp;s to 12.4&nbsp;s</b> with a warm cache.</p>
           </div>
           <details>
@@ -91,16 +89,15 @@
 
         <article id="lws">
           <h3><a class="project-name" href="https://github.com/kubernetes-sigs/lws">
-            <svg class="icon project-icon" aria-hidden="true"><use href="#workers"/></svg>
             <span>LeaderWorkerSet <span class="short">(LWS)</span></span><svg class="icon arrow" aria-hidden="true"><use href="#out"/></svg>
           </a></h3>
           <ul class="highlights">
-            <li><strong>Restart budgets</strong> · Simultaneous worker failures now count only once against the group’s restart budget.</li>
-            <li><strong>Failure recovery</strong> · I fixed missed worker deletions during downtime and a deadlock after <code>Hash</code> leader eviction.</li>
-            <li><strong>Volcano</strong> · Kubernetes now cleans up stale PodGroups after rolling updates and scale-down.</li>
+            <li><strong>Restart budgets</strong> Simultaneous worker failures now count only once against the group’s restart budget.</li>
+            <li><strong>Failure recovery</strong> I fixed missed worker deletions during downtime and a deadlock after <code>Hash</code> leader eviction.</li>
+            <li><strong>Volcano</strong> Kubernetes now cleans up stale PodGroups after rolling updates and scale&#8209;down.</li>
           </ul>
           <div class="progress">
-            <h4><svg class="icon" aria-hidden="true"><use href="#clock"/></svg>In progress</h4>
+            <h4>In progress</h4>
             <p>I’m extending recovery to failed workers in both modes and to failed <code>Ordinal</code> leaders.</p>
           </div>
           <details>
@@ -120,7 +117,6 @@
       <div class="more">
         <article id="mcpvfs">
           <h3><a class="project-name" href="https://github.com/pandacooming/mcpvfs">
-            <svg class="icon project-icon" aria-hidden="true"><use href="#folder"/></svg>
             mcpvfs<svg class="icon arrow" aria-hidden="true"><use href="#out"/></svg>
           </a></h3>
           <p>I built this Go tool to mount MCP servers as read-only filesystems on macOS and Linux. Its <code>--private</code> mode redacts sensitive fields and lets agents <a href="https://github.com/pandacooming/mcpvfs/tree/main/examples/postgres">analyze results locally</a>.</p>
